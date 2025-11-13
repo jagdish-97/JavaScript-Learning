@@ -52,4 +52,37 @@ let biginteger = 23443234n
 console.log(biginteger)
 console.log(typeof biginteger)
 //symbol
-let symboluni   = 
+let symboluni = Symbol('you')
+console.log(symboluni)
+console.log(typeof symboluni)
+
+//Non-Primitive (Reference) Data Types
+/**An Object is a collection of key–value pairs used to store multiple pieces of data together.
+Each value is accessed using its key (also called a property name).*/
+// object
+let person = {
+    Name :"Jagdish",
+    city:"pb"
+}
+console.log (person.city)
+console.log (typeof person)
+
+//array
+/**
+An Array is a special type of object used to store ordered lists of values.
+Each value is called an element, and every element has an index (starting from 0).
+ */
+
+let List = [33,44,"Jagdish",09]
+console.log(List[4])
+console.log(List[1])
+console.log(typeof List)
+
+//function 
+// it is a block of code in which we can reuse multiple time 
+
+function fun() {
+    console.log ("lets fun");
+}
+console.log (fun());
+console.log(typeof fun);
